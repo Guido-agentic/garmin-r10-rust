@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package protos;
+
+message AlertNotification {
+  optional AlertDetails AlertNotification = 1001;
+}
+
+message AlertDetails {
+  optional Metrics metrics = 2;
+}
+
+message Metrics {
+  optional BallMetrics ball_metrics = 3;
+}
+
+message BallMetrics {
+  optional float launch_angle = 1;
+  optional float ball_speed = 3;
+  optional float total_spin = 5;
+  optional float carry_distance = 8;
+  optional float total_distance = 9;
+}
